@@ -4,15 +4,6 @@ I'm a passionate **Full Stack Developer in the making**, currently focused on ma
 
 ---
 
-## 🚀 What I'm Currently Learning
-- Full Stack Development (Frontend ➝ Backend)
-- React.js (Components, Hooks, State Management)
-- Node.js + Express.js (REST APIs, Middleware, Auth)
-- MongoDB (Schemas, Models, Mongoose)
-- Git & GitHub (Branching, Pull Requests, Collaboration)
-
----
-
 ## 🛠️ Tech Stack (So Far)
 **Frontend:**  
 HTML • CSS • JavaScript (ES6+) • React.js • TailwindCSS  
@@ -47,13 +38,6 @@ VS Code • Git • GitHub • Postman • Vite
 - Deep diving into APIs, performance & clean code  
 - Building scalable backend structures  
 - Applying for full-stack / frontend opportunities  
-
----
-
-## 📫 Contact Me
-**Email:** askabhishekpundir@gmail.com  
-**GitHub:** [github.com/askpundir-dev](https://github.com/askpundir-dev)
-
 ---
 
 ⭐ *Always learning, always building — one project at a time.*
